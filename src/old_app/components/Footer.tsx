@@ -76,6 +76,7 @@ import Link from "next/link";
                   { label: "Digital Marketing", href: "/best-online-digital-marketing-courses-delhi/" },
                   { label: "Cloud Computing", href: "/cloud-computing-online-courses-delhi/" },
                   { label: "Financial Modeling", href: "/financial-modelling-course-delhi/" },
+                   { label: "Data Science with Gen AI", href: "/data-science-with-gen-ai-course-in-delhi/" },
                 ].map(({ label, href }) => (
                   <li key={label}>
                     <a

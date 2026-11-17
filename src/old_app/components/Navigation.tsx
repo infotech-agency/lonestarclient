@@ -915,23 +915,45 @@ useEffect(() => {
 
 //   return short.trim();
 // };
-  const menuItems = [
-  // {
-  //   label: "Courses",
-  //   submenu: [
-  //     ...(courses?.map((course) => ({
-  //       label:
-  //         course.title.length > 35
-  //           ? course.title.slice(0, 30) + ""
-  //           : course.title,
-  //       href: `/${course.slug}`,
-  //     })) || []),
-  //     {
-  //       label: "All Courses",
-  //       href: "/courses",
-  //     },
-  //   ],
-  // },
+//   const menuItems = [
+//   // {
+//   //   label: "Courses",
+//   //   submenu: [
+//   //     ...(courses?.map((course) => ({
+//   //       label:
+//   //         course.title.length > 35
+//   //           ? course.title.slice(0, 30) + ""
+//   //           : course.title,
+//   //       href: `/${course.slug}`,
+//   //     })) || []),
+//   //     {
+//   //       label: "All Courses",
+//   //       href: "/courses",
+//   //     },
+//   //   ],
+//   // },
+//   {
+//     label: "Courses",
+//     submenu: [
+//       ...(courses?.map((course) => ({
+//         label: getShortTitle(course.title),
+//         href: `/${course.slug}`,
+//       })) || []),
+//       {
+//         label: "All Courses",
+//         href: "/courses",
+//       },
+//     ],
+//   },
+//   { label: "About Us", href: "/about" },
+//   { label: "Our Placement", href: "/our-placement" },
+//   { label: "Testimonials", href: "/testimonials" },
+//   { label: "Blog", href: "/blog" },
+//   { label: "Contact Us", href: "/contact" },
+// ];
+
+
+const menuItems = [
   {
     label: "Courses",
     submenu: [
@@ -939,17 +961,37 @@ useEffect(() => {
         label: getShortTitle(course.title),
         href: `/${course.slug}`,
       })) || []),
+       {
+        label: "Data Science with Gen AI",
+        href: "/data-science-with-gen-ai-course-in-delhi/",
+      },
       {
         label: "All Courses",
         href: "/courses",
       },
+     
     ],
   },
-  { label: "About Us", href: "/about" },
-  { label: "Our Placement", href: "/our-placement" },
-  { label: "Testimonials", href: "/testimonials" },
-  { label: "Blog", href: "/blog" },
-  { label: "Contact Us", href: "/contact" },
+  {
+    label: "About Us",
+    href: "/about",
+  },
+  {
+    label: "Our Placement",
+    href: "/our-placement",
+  },
+  {
+    label: "Testimonials",
+    href: "/testimonials",
+  },
+  {
+    label: "Blog",
+    href: "/blog",
+  },
+  {
+    label: "Contact Us",
+    href: "/contact",
+  },
 ];
 
 const toggleMobileDropdown = (label: string) => {
