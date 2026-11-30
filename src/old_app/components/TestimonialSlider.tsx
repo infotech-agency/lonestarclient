@@ -127,7 +127,38 @@ const testimonials = [
   text: "I started with little coding experience, and the structured lessons helped me build a strong foundation in Python. Regular exercises and small projects made functions, data structures and problem-solving easier to understand.",
   avatar: "IS"
 },
-
+{
+  name: "Aditya Malhotra",
+  course: "Cybersecurity",
+  company: "Tech Mahindra",
+  rating: 5,
+  text: "The cybersecurity training provided a great balance of theoretical knowledge and practical labs. Learning network security, ethical hacking and vulnerability assessment helped me develop the skills needed for real-world security challenges.",
+  avatar: "AM"
+},
+{
+  name: "Kavya Reddy",
+  course: "UI/UX Design",
+  company: "Accenture",
+  rating: 5,
+  text: "The UI/UX training was very practical and engaging. I learned Figma, wireframing, prototyping and user research by working on real design assignments. The portfolio guidance was especially helpful in preparing for design interviews.",
+  avatar: "KR"
+},
+{
+  name: "Sahil Arora",
+  course: "Java Programming",
+  company: "Cognizant",
+  rating: 5,
+  text: "The Java course helped me understand object-oriented programming, data structures and core programming concepts. Regular coding practice and mentor support improved my problem-solving abilities and technical interview preparation.",
+  avatar: "SA"
+},
+{
+  name: "Meera Joshi",
+  course: "Financial Modeling",
+  company: "Deloitte",
+  rating: 5,
+  text: "The financial modeling course gave me practical experience with Excel, financial statements, forecasting and valuation techniques. The hands-on assignments helped me understand how financial analysis is applied in professional business environments.",
+  avatar: "MJ"
+},
 ];
 
 export function TestimonialsSlider() {
