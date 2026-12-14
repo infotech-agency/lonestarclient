@@ -159,6 +159,38 @@ const testimonials = [
   text: "The financial modeling course gave me practical experience with Excel, financial statements, forecasting and valuation techniques. The hands-on assignments helped me understand how financial analysis is applied in professional business environments.",
   avatar: "MJ"
 },
+{
+  name: "Rohan Mehta",
+  course: "Full Stack Development",
+  company: "Infosys",
+  rating: 5,
+  text: "The Full Stack Development program provided excellent hands-on experience with HTML, CSS, JavaScript, React and Node.js. Building real-world projects helped me strengthen my development skills and gain confidence in working on complete web applications.",
+  avatar: "RM"
+},
+{
+  name: "Ananya Sharma",
+  course: "Data Science",
+  company: "Wipro",
+  rating: 5,
+  text: "The Data Science training helped me develop a strong understanding of Python, data analysis, machine learning and visualization. Practical projects and mentor guidance made complex concepts easier to understand and apply.",
+  avatar: "AS"
+},
+{
+  name: "Arjun Kapoor",
+  course: "Cloud Computing",
+  company: "HCL Technologies",
+  rating: 5,
+  text: "The cloud computing course provided valuable knowledge of AWS, cloud architecture, deployment and infrastructure management. Working on practical assignments helped me understand how cloud technologies are used in modern IT environments.",
+  avatar: "AK"
+},
+{
+  name: "Priya Nair",
+  course: "Digital Marketing",
+  company: "Publicis Groupe",
+  rating: 5,
+  text: "The digital marketing program covered SEO, social media marketing, Google Ads and campaign analytics in detail. Practical exercises helped me understand campaign planning, audience targeting and performance optimization.",
+  avatar: "PN"
+},
 ];
 
 export default function TestimonialsPage() {

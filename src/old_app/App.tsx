@@ -40,6 +40,7 @@ import TestimonialsSlider from './components/TestimonialSlider';
 import FullWidthMap from './components/FullWidthMap';
 import HomePlacementsSlider from './components/HomePlacementsSlider';
 import HomeBlogSlider from './components/HomeBlogSlider';
+import ClassroomsMarquee from './components/ClassroomsMarquee';
 
 function CourseDetails() {
   const { slug } = useParams();
@@ -222,6 +223,7 @@ export default function App() {
         <IndustryExperts />
         <ExpertRecommendedCourses />
         <SuccessStories />
+        <ClassroomsMarquee/>
         <WhyChooseUsSection />
         <HomePlacementsSlider/>
         <New />
