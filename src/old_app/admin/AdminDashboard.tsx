@@ -3378,6 +3378,7 @@ export default function AdminDashboard({
                           <option>Digital Marketing</option>
                           <option>Cloud Computing</option>
                           <option>Career Tips</option>
+                          <option>Generative AI</option>
                         </select>
                       </div>
                       <div>

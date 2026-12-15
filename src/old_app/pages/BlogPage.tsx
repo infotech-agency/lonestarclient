@@ -3,7 +3,6 @@
 // import { Navigation } from "../components/Navigation";
 // import { Footer } from "../components/Footer";
 // import Link from "next/link";
-;
 // import { BASE_URL } from "../../../utils/baseUrl";
 
 // interface Blog {
@@ -90,7 +89,6 @@
 // }
 // BlogPage.tsx (updated)
 
-
 import { useState, useEffect } from "react";
 import { Navigation } from "../components/Navigation";
 import { Footer } from "../components/Footer";
@@ -109,7 +107,7 @@ interface Blog {
 
 export default function BlogPage() {
   const [blogs, setBlogs] = useState<Blog[]>([]);
-  console.log("blogs", blogs)
+  console.log("blogs", blogs);
   const [loading, setLoading] = useState(true);
   // console.log(BASE_URL)
   useEffect(() => {
@@ -132,22 +130,34 @@ export default function BlogPage() {
         <div className="mx-auto max-w-7xl px-4">
           <h1 className="text-4xl font-bold text-gray-900">Our Blog</h1>
           <p className="mt-4 text-lg text-gray-600">
-            Read the latest blogs, career tips, course updates, and industry insights from Lone Star Academy.
+            Read the latest blogs, career tips, course updates, and industry
+            insights from Lone Star Academy.
           </p>
 
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {loading ? (
               [1, 2, 3].map((i) => (
-                <div key={i} className="h-80 animate-pulse rounded-2xl bg-gray-200" />
+                <div
+                  key={i}
+                  className="h-80 animate-pulse rounded-2xl bg-gray-200"
+                />
               ))
             ) : blogs.length > 0 ? (
               blogs.map((blog) => (
+                <Link
+                      // ${process.env.NEXT_PUBLIC_SITE_URL}
+                      href={`/blog/${blog.slug}`}
+                      className="mt-4 inline-flex items-center gap-2 text-blue-600 font-medium hover:text-blue-700"
+                    >
                 <div
                   key={blog._id}
                   className="group overflow-hidden rounded-2xl bg-white shadow-md transition hover:shadow-xl"
                 >
                   <img
-                    src={blog.image || "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"}
+                    src={
+                      blog.image ||
+                      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                    }
                     alt={blog.title}
                     className="h-48 w-full object-cover transition duration-500 group-hover:scale-105"
                   />
@@ -161,19 +171,20 @@ export default function BlogPage() {
                     <p className="mt-2 text-sm text-gray-600 line-clamp-2">
                       {blog.excerpt}
                     </p>
-                    <Link
-                    // ${process.env.NEXT_PUBLIC_SITE_URL}
-                      href={`/blog/${blog.slug}`}
-                      className="mt-4 inline-flex items-center gap-2 text-blue-600 font-medium hover:text-blue-700"
-                    >
+                    
                       Read More
-                      <span className="transition-transform group-hover:translate-x-1">→</span>
-                    </Link>
+                      <span className="transition-transform group-hover:translate-x-1">
+                        →
+                      </span>
+                    {/* </Link> */}
                   </div>
                 </div>
+                </Link>
               ))
             ) : (
-              <p className="col-span-full text-center text-gray-500">No blogs found.</p>
+              <p className="col-span-full text-center text-gray-500">
+                No blogs found.
+              </p>
             )}
           </div>
         </div>

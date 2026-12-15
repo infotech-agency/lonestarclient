@@ -291,16 +291,16 @@ export default function HomeBlogSlider() {
                 aria-label={`${index + 1} of ${blogs.length}`}
                 className="group flex w-[88%] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#e3e9f1] bg-white transition-colors duration-300 hover:border-[#b9cbe3] sm:w-[calc((100%-24px)/2)] lg:w-[calc((100%-48px)/3)]"
               >
+                <Link
+                 href={`/blog/${blog.slug}`}
+                      aria-label={`Read article: ${blog.title}`}>
                 <BlogImage blog={blog} />
 
                 <div className="flex flex-1 flex-col p-5 sm:p-6">
                   <h3 className="text-xl font-bold leading-snug tracking-tight text-[#152e50]">
-                    <Link
-                      href={`/blog/${blog.slug}`}
-                      className="line-clamp-2 transition-colors hover:text-[#1760af]"
-                    >
+                    
                       {blog.title}
-                    </Link>
+                    {/* </Link> */}
                   </h3>
 
                   <p className="mt-3 line-clamp-3 text-sm leading-7 text-slate-500">
@@ -321,6 +321,7 @@ export default function HomeBlogSlider() {
                     </Link>
                   </div>
                 </div>
+                </Link>
               </article>
             ))}
           </div>

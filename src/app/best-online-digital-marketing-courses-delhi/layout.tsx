@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 
 export const metadata: Metadata = {
   title:
-    "Digital Marketing Course in Delhi with Placement | Lone Star Academy",
+    "Digital Marketing Course in Delhi | Lone Star Academy",
   description:
     "Join Lone Star Academy for a digital marketing course in Delhi. Learn SEO, Google Ads, social media marketing with practical training and placement assistance.",
   keywords: [

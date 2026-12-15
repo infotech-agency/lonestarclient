@@ -3,8 +3,8 @@
   import '../styles/tailwind.css';
 
   export const metadata: Metadata = {
-    title: 'Data Science & Data Analytics Institute in Delhi | Lone Star Academy',
-    description: "Join a leading data science institute in Delhi & data analytics institute in Delhi. Learn from experts with live projects, practical training and placement support.",
+    title: 'Data Science & Analytics Institute in Delhi | Lone Star Academy',
+    description: "Join Lone Star Academy in Janakpuri, Delhi, for practical Data Science, Data Analytics and Digital Marketing courses with placement assistance.",
     keywords: "data science institute, data science institute in delhi, data science training institute, best data science institute in delhi, best institute for data science in delhi, data analytics institute in delhi, best data analytics institute in delhi, best institute for data analytics in delhi, best institute of data analytics in delhi",
     openGraph: {
       type: 'website',

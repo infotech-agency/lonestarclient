@@ -13,7 +13,6 @@ const HeroSection: React.FC = () => {
       </div>
 
       <div className="mx-auto grid min-h-[90vh] max-w-7xl grid-cols-1 items-center gap-10 px-4 py-14 sm:px-6 md:py-16 lg:grid-cols-2 lg:px-8 lg:py-20">
-        
         {/* Left Side Image */}
         <div className="relative order-1 flex justify-center lg:order-1">
           <div className="relative w-full max-w-md sm:max-w-lg lg:max-w-xl">
@@ -24,10 +23,16 @@ const HeroSection: React.FC = () => {
                   <Award className="h-6 w-6" />
                 </div>
                 <div>
-                  <p className="text-sm font-medium text-slate-500">Top Rated Institute</p>
-<p className="text-lg text-slate-700">
-  <span className="font-bold text-slate-900">Industry Focused</span> training designed for real-world skills.
-</p>                </div>
+                  <p className="text-sm font-medium text-slate-500">
+                    Top Rated Institute
+                  </p>
+                  <p className="text-lg text-slate-700">
+                    <span className="font-bold text-slate-900">
+                      Industry Focused
+                    </span>{" "}
+                    training designed for real-world skills.
+                  </p>{" "}
+                </div>
               </div>
             </div>
 
@@ -49,10 +54,13 @@ const HeroSection: React.FC = () => {
                   <Users className="h-6 w-6" />
                 </div>
                 <div>
-                  <p className="text-sm font-medium text-slate-500">Trusted by Students</p>
-<p className="text-xl font-bold text-slate-900">
-  15,000+
-</p>                </div>
+                  <p className="text-sm font-medium text-slate-500">
+                    Trusted by Students
+                  </p>
+                  <p className="text-xl font-bold text-slate-900">
+                    15,000+
+                  </p>{" "}
+                </div>
               </div>
             </div>
           </div>
@@ -65,16 +73,16 @@ const HeroSection: React.FC = () => {
           </span> */}
 
           <h1 className="mt-6 text-4xl font-extrabold leading-tight text-slate-900 sm:text-5xl md:text-6xl">
-         Best Data Science{" "}
+            Data Science & Data Analytics{" "}
             <span className="bg-gradient-to-r from-blue-600 to-blue-700 bg-clip-text text-transparent">
-              & Data Analytics Institute in Delhi.
-
-
+              Institute in Delhi.
             </span>{" "}
-         </h1>
+          </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg lg:mx-0">
-        Lone Star Academy, a proud member of the National Career Service (Ministry of Labour & Employment), was established in 2013 by a USA-based data scientist.
+            Lone Star Academy, a proud member of the National Career Service
+            (Ministry of Labour & Employment), was established in 2013 by a
+            USA-based data scientist.
           </p>
 
           {/* Feature points */}
@@ -82,19 +90,25 @@ const HeroSection: React.FC = () => {
             <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
               <Briefcase className="mx-auto mb-3 h-6 w-6 text-cyan-700 lg:mx-0" />
               <h3 className="font-semibold text-slate-900">Job Ready Skills</h3>
-              <p className="mt-1 text-sm text-slate-600">Practical and career-focused modules.</p>
+              <p className="mt-1 text-sm text-slate-600">
+                Practical and career-focused modules.
+              </p>
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
               <Award className="mx-auto mb-3 h-6 w-6 text-cyan-700 lg:mx-0" />
               <h3 className="font-semibold text-slate-900">Expert Mentors</h3>
-              <p className="mt-1 text-sm text-slate-600">Learn from experienced industry trainers.</p>
+              <p className="mt-1 text-sm text-slate-600">
+                Learn from experienced industry trainers.
+              </p>
             </div>
 
             <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
               <Users className="mx-auto mb-3 h-6 w-6 text-cyan-700 lg:mx-0" />
               <h3 className="font-semibold text-slate-900">Strong Community</h3>
-              <p className="mt-1 text-sm text-slate-600">Grow with a network of future professionals.</p>
+              <p className="mt-1 text-sm text-slate-600">
+                Grow with a network of future professionals.
+              </p>
             </div>
           </div>
 
@@ -118,7 +132,6 @@ const HeroSection: React.FC = () => {
           </div>
 
           {/* Bottom stats */}
-        
         </div>
       </div>
     </section>
