@@ -969,6 +969,10 @@ const menuItems = [
         label: "Data Analytics with Gen AI",
         href: "/data-analytics-with-gen-ai-course-delhi/",
       },
+       {
+        label: "Business Analytics with Gen AI",
+        href: "/business-analytics-with-gen-ai-course-in-delhi/",
+      },
       {
         label: "All Courses",
         href: "/courses",
