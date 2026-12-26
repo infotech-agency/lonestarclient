@@ -191,6 +191,38 @@ const testimonials = [
   text: "The digital marketing program covered SEO, social media marketing, Google Ads and campaign analytics in detail. Practical exercises helped me understand campaign planning, audience targeting and performance optimization.",
   avatar: "PN"
 },
+{
+  name: "Rohit Verma",
+  course: "Full Stack Development",
+  company: "TCS",
+  rating: 5,
+  text: "The full stack development course gave me hands-on experience with React, Node.js, Express and MongoDB. Building real-world projects improved my coding skills and confidence in developing complete web applications.",
+  avatar: "RV"
+},
+{
+  name: "Sneha Patel",
+  course: "Artificial Intelligence",
+  company: "Accenture",
+  rating: 5,
+  text: "The AI training program helped me understand machine learning algorithms, neural networks and model development. The practical sessions and supportive mentors made advanced topics easier to grasp.",
+  avatar: "SP"
+},
+{
+  name: "Vivek Singh",
+  course: "DevOps Engineering",
+  company: "Cognizant",
+  rating: 5,
+  text: "The DevOps course covered Git, Docker, Kubernetes and CI/CD pipelines in a practical and structured way. The deployment exercises helped me understand how development and operations work together.",
+  avatar: "VS"
+},
+{
+  name: "Meera Joshi",
+  course: "UI/UX Design",
+  company: "Infosys",
+  rating: 5,
+  text: "The UI/UX design program helped me strengthen my skills in Figma, wireframing, prototyping and user research. Working on design projects taught me how to create intuitive and user-friendly digital experiences.",
+  avatar: "MJ"
+}
 ];
 
 export function TestimonialsSlider() {
